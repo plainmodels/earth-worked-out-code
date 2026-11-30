@@ -1,0 +1,19 @@
+id,beat,claim,evidence,source,status
+1,"b01,b12","Largest stone in the 60 m/s storm: 5 mm embryo grows to 124 mm in 47 min",storm2d.py run 2026-11-16,experiments/ec03-hail/storm2d.json,OBSERVED (model)
+2,b05,"NSSL: hailstones grow by colliding with liquid water drops that freeze onto the surface",NSSL 'Hail Basics' read 2026-11-16 quoted,nssl.noaa.gov/education/svrwx101/hail/,VERIFIED
+3,"b06,b19","No liquid water above about -40; hail does not grow at the storm top","NSSL: 'Hailstones also do not grow from being lofted to the top... below -40F all liquid water will have frozen'",nssl.noaa.gov/education/svrwx101/hail/,VERIFIED
+4,"b07,b08","Solid ice sphere fall speed at ground: 46 km/h (1 cm), 97 (4.4 cm), 122 (7 cm), 178 (15 cm); C_d 0.6, 900 kg/m3, air 1.2 kg/m3","hail.py vt formula",experiments/ec03-hail/results.json,BY CONSTRUCTION
+5,b08,"NSSL fall speeds of real stones: <1 in 9-25 mph; 1-1.75 in 25-40 mph; 2-4 in 44-72 mph; >4 in can exceed 100 mph; 3D-printed casts in a vertical wind tunnel fall slower than ice spheres",NSSL 'Hail Basics' quoted; mph converted x1.609,nssl.noaa.gov/education/svrwx101/hail/,VERIFIED
+6,"b10,b11","2D kinematic storm: 30 km slice, updraft Gaussian 5 km, storm-relative wind -3 to +8 m/s; 196 embryos (49 x positions x 4 heights)","storm2d.py; first try with -8..+20 m/s and 4 km updraft swept stones out early (stated in code)",experiments/ec03-hail/storm2d.py,BY CONSTRUCTION
+7,b11,"At 60 m/s: 101 of 196 melted; 6 exceeded 70 mm, all starting 5.5-6 km on the inflow side at 5-7 km height (all big stones in every run: 5-6.5 km out)",storm2d.json grid,experiments/ec03-hail/storm2d.json,OBSERVED (model)
+8,b13,"Largest stone by peak updraft: 20 m/s 19 mm, 30: 39, 40: 62, 50: 91, 60: 124, 70: 158",storm2d.json,experiments/ec03-hail/storm2d.json,OBSERVED (model)
+9,b14,"Baseball-plus stones took 36 to 52 minutes aloft",storm2d.json best t,experiments/ec03-hail/storm2d.json,OBSERVED (model)
+10,b15,"NOAA size names: pea 1/4 in, quarter 1 in, golf ball 1 3/4 in, baseball 2 3/4 in, softball 4 in",NSSL 'Hail Basics' size list,nssl.noaa.gov/education/svrwx101/hail/,VERIFIED
+11,b16,"Vivian, SD, 23 July 2010: 8.0 in diameter, 18.625 in circumference, 1.9375 lb (0.88 kg); NSSL page says June 23, NWS Aberdeen says July 23 (used)",NWS Aberdeen record page quoted,weather.gov/abr/vivianhailstone,VERIFIED
+12,b17,"Solid ice sphere 203 mm at 900 kg/m3 = 3.94 kg; real stone 0.88 kg",arithmetic,-,BY CONSTRUCTION
+13,b18,"Limits: kinematic (prescribed) air; solid spheres; one 2D slice",-,-,LIMIT STATED
+14,b17a,"Stones leaving the 0 C level through air warming 6.5 K/km to 30 C: up to 8 mm melt entirely; 10 mm arrives at 4 mm (93% lost); 70 mm loses 4%",melt.py run 2026-11-16,experiments/ec03-hail/melt.json,OBSERVED (model)
+15,b17b,"Share of embryos melted: 77% at 20 m/s down to 49% at 70 m/s",storm2d.json counts,experiments/ec03-hail/storm2d.json,OBSERVED (model)
+16,b17c,"NSSL: instant freezing traps air (cloudy ice); slow freezing lets bubbles escape (clear); layers are not simply up-down cycles",NSSL Hail Basics quoted,nssl.noaa.gov/education/svrwx101/hail/,VERIFIED
+17,b17d,"NSSL: Nebraska, Colorado, Wyoming have the most hailstorms; 'hail alley' averages 7-9 hail days a year",NSSL Hail Basics quoted,nssl.noaa.gov/education/svrwx101/hail/,VERIFIED
+18,b17d,"High ground has its freezing level closer to the surface, so less warm air to fall through",physical reasoning (lapse rate from a higher base); not quoted from a source,-,ESTIMATED

@@ -1,0 +1,12 @@
+[
+ {"id": "short1_grow", "title": "I followed one speck of ice through a thunderstorm for 47 minutes",
+  "head": ["A 5 mm speck of ice.", "47 minutes later: 124 mm."], "beats": ["b01", "b12"], "sx": 20, "sw": 1880,
+  "tag": "Full video: why hail can grow bigger than a baseball",
+  "thumb": {"big": ["5 mm →", "124 mm"], "small": "one hailstone, simulated", "beat": "b12", "at": 0.92},
+  "description": "A simulated thunderstorm with a 60 m/s updraft: a 5 mm ice embryo drifts into the updraft, collects supercooled water between 0 and -40 C, and lands 47 minutes later at 124 mm. Model with stated limits. From the full video on Earth Worked Out. #hail #weather #science\n\nSubscribe: https://www.youtube.com/@EarthWorkedOut?sub_confirmation=1"},
+ {"id": "short2_record", "title": "The record US hailstone was 20 cm across. A solid ice ball that size would weigh 4 kg",
+  "head": ["8 inches across.", "Why only 0.88 kg?"], "beats": ["b16", "b17"], "sx": 20, "sw": 1880,
+  "tag": "Full video: why hail can grow bigger than a baseball",
+  "thumb": {"big": ["20 cm HAIL", "0.88 kg?"], "small": "Vivian, South Dakota, 2010", "beat": "b16", "at": 0.9},
+  "description": "Vivian, South Dakota, 23 July 2010: 8.0 inches across, 1.9375 lb (US National Weather Service). A solid ice sphere that wide would weigh about 3.9 kg; hail size is the widest measurement and giant hail is irregular. From the full video on Earth Worked Out. #hail #weather #science\n\nSubscribe: https://www.youtube.com/@EarthWorkedOut?sub_confirmation=1"}
+]
