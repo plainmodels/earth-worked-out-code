@@ -1,0 +1,12 @@
+[
+ {"id": "short1_twoclouds", "title": "Same physics, two clouds: a 1 km puff and a 12 km supercell",
+  "head": ["Same physics.", "Why so different?"], "beats": ["b01", "b17"], "sx": 20, "sw": 1880,
+  "tag": "Full video: every kind of storm, simulated from the air up",
+  "thumb": {"big": ["SAME AIR,", "TWO STORMS"], "small": "a cumulus and a supercell", "beat": "b01", "at": 0.95},
+  "description": "One parcel model of rising air, two afternoons: a fair-weather cumulus about 1.3 km deep, and a supercell topping out near 12 km with 33 m/s updrafts. Fuel (CAPE) sets how strong; wind change with height sets what kind. Model with stated limits. From the full video on Earth Worked Out. #weather #thunderstorm #science\n\nSubscribe: https://www.youtube.com/@EarthWorkedOut?sub_confirmation=1"},
+ {"id": "short2_dewpoint", "title": "12 degrees more dew point, 700 times the storm fuel",
+  "head": ["Same heat, more moisture.", "700 times the fuel."], "beats": ["b09", "b10"], "sx": 20, "sw": 1880,
+  "tag": "Full video: every kind of storm, simulated from the air up",
+  "thumb": {"big": ["7 J/kg →", "5,022 J/kg"], "small": "only the dew point changed", "beat": "b09", "at": 0.95},
+  "description": "Keep the ground at 31 C and change only the dew point: storm fuel (CAPE) in a parcel model rises from 7 J/kg at 12 C to 5,022 J/kg at 24 C. The theoretical top updraft is sqrt(2 x CAPE). From the full video on Earth Worked Out. #weather #thunderstorm #science\n\nSubscribe: https://www.youtube.com/@EarthWorkedOut?sub_confirmation=1"}
+]

@@ -1,0 +1,532 @@
+{
+ "episode": "ec04",
+ "title": "Every Kind of Storm, Simulated From the Air Up",
+ "voice": "am_michael",
+ "lang": "en-us",
+ "speed": 0.95,
+ "gap": 0.6,
+ "tail": 11,
+ "beats": [
+  {
+   "id": "b01",
+   "chapter": "",
+   "scene": "ec04_clouds",
+   "p": {
+    "ks": [
+     0,
+     3
+    ],
+    "head": "same physics, two afternoons · from the model"
+   },
+   "text": "These two clouds come from the same few lines of physics. The only differences are how humid the air is near the ground, and how much the wind changes with height. One is a fair weather cumulus, 1.3 kilometres deep. The other is a supercell: its top is 11.8 kilometres up, and the air inside it rises at 33 metres a second or more.",
+   "visual": "two clouds grow: cumulus and supercell"
+  },
+  {
+   "id": "b02",
+   "chapter": "",
+   "scene": "statement",
+   "p": {
+    "lines": [
+     "Every kind of storm",
+     "is one parcel of air,",
+     "asked two questions."
+    ],
+    "accent": [
+     2
+    ]
+   },
+   "text": "Every kind of storm, from a harmless puff to a supercell, comes from one rising parcel of air and the answers to two questions. How much fuel does it have, and what does the wind do to it?",
+   "visual": "statement"
+  },
+  {
+   "id": "b03",
+   "chapter": "",
+   "scene": "title",
+   "p": {
+    "title": [
+     "Every kind of storm,",
+     "simulated from the air up"
+    ],
+    "sub": "one parcel model, four skies"
+   },
+   "text": "Every kind of storm, simulated from the air up.",
+   "visual": "title card"
+  },
+  {
+   "id": "b04",
+   "chapter": "In this video",
+   "scene": "bullets",
+   "p": {
+    "head": "We will find out",
+    "items": [
+     "Why warm, humid air rises on its own",
+     "How much fuel a storm has, in one number",
+     "Why real updrafts are slower than the theory",
+     "How a warm layer can hold a storm back",
+     "How wind turns a thunderstorm into a supercell"
+    ]
+   },
+   "text": "We will find out why warm, humid air rises on its own, how to measure a storm's fuel in one number, why real updrafts are slower than the theory says, how a warm layer of air can hold a storm back, and how the wind turns an ordinary thunderstorm into a supercell.",
+   "visual": "four bullets"
+  },
+  {
+   "id": "b05",
+   "chapter": "1 · One parcel of air",
+   "scene": "equation",
+   "p": {
+    "label": "the rule behind every storm",
+    "eq": "warmer than around it → it rises",
+    "where": [
+     "a rising parcel cools as it expands",
+     "once it is saturated, condensation heats it back up"
+    ],
+    "foot": "the whole model is this rule, applied every 20 metres"
+   },
+   "text": "The rule behind every storm is simple. A parcel of air that is warmer than the air around it is lighter, so it rises. As it rises it expands and cools. But humid air has a trick: once it cools to its dew point, water vapour condenses into cloud, and condensing releases heat. So humid air cools more slowly as it climbs, and can stay warmer than its surroundings all the way up.",
+   "visual": "equation card"
+  },
+  {
+   "id": "b06",
+   "chapter": "1 · One parcel of air",
+   "scene": "ec04_sounding",
+   "p": {
+    "k": 0
+   },
+   "text": "Here is my model on a calm summer afternoon, twenty six degrees at the ground. The black line is the temperature of the air around us. The green line is a parcel rising from the ground. It forms a cloud at 1.4 kilometres, rises a little further, and then hits a warm layer, an inversion, that stops it. The result is a small cloud with a flat base, about 1.3 kilometres deep.",
+   "visual": "sounding: cumulus case"
+  },
+  {
+   "id": "b06b",
+   "chapter": "1 · One parcel of air",
+   "scene": "table",
+   "p": {
+    "head": "cloud base: the model against the FAA's rule of thumb (temperature–dew point gap ÷ 4.4 °F × 1,000 ft)",
+    "hdr": [
+     "afternoon",
+     "gap",
+     "model",
+     "FAA rule"
+    ],
+    "cols": [
+     0,
+     560,
+     800,
+     1080
+    ],
+    "rows": [
+     [
+      "fair-weather cumulus",
+      "11 °C",
+      "1,380 m",
+      "1,372 m"
+     ],
+     [
+      "ordinary thunderstorm",
+      "13 °C",
+      "1,640 m",
+      "1,621 m"
+     ],
+     [
+      "supercell",
+      "12 °C",
+      "1,520 m",
+      "1,496 m"
+     ]
+    ],
+    "foot": "rising air closes the gap between temperature and dew point at about 2.4 °C per 300 m"
+   },
+   "text": "A quick check that the model is honest. Pilots estimate cloud base with a rule from the FAA: rising air closes the gap between its temperature and its dew point by four point four Fahrenheit degrees every thousand feet. For our calm afternoon that rule says 1,372 metres; the model says 1,380. For the thunderstorm, 1,621 against 1,640. For the supercell, 1,496 against 1,520.",
+   "visual": "table: model cloud base vs FAA rule"
+  },
+  {
+   "id": "b07",
+   "chapter": "1 · One parcel of air",
+   "scene": "quote",
+   "p": {
+    "lines": [
+     "…scattered cumulus clouds showing little vertical growth",
+     "on an otherwise sunny day used to be termed",
+     "“cumulus humilis” or “fair weather cumulus”…"
+    ],
+    "hl": [
+     0
+    ],
+    "src": "US National Weather Service, Louisville, “Cloud Classification”",
+    "src_short": "NWS"
+   },
+   "text": "Meteorologists call that a fair weather cumulus: scattered clouds with little vertical growth on an otherwise sunny day. Same physics as a thunderstorm. It just runs out of fuel, and hits a lid.",
+   "visual": "NWS quote"
+  },
+  {
+   "id": "b08",
+   "chapter": "2 · The fuel",
+   "scene": "ec04_sounding",
+   "p": {
+    "k": 1
+   },
+   "text": "Now a hotter, more humid afternoon: thirty degrees, dew point seventeen, and no lid. The parcel forms a cloud at 1.6 kilometres and keeps going, warmer than its surroundings, until 10.5 kilometres. The red area between the two lines is its fuel. Meteorologists call it CAPE: convective available potential energy. Here it is 1,280 joules for every kilogram of air.",
+   "visual": "sounding: thunderstorm case, CAPE shaded"
+  },
+  {
+   "id": "b09",
+   "chapter": "2 · The fuel",
+   "scene": "hbars",
+   "p": {
+    "head": "fuel (CAPE) by the dew point at the ground · 31 °C air · from the model",
+    "rows": [
+     {
+      "label": "dew point 12 °C",
+      "value": 7,
+      "txt": "7 J/kg",
+      "col": "#1f6f8b"
+     },
+     {
+      "label": "dew point 15 °C",
+      "value": 496,
+      "txt": "496 J/kg",
+      "col": "#1f6f8b"
+     },
+     {
+      "label": "dew point 18 °C",
+      "value": 1576,
+      "txt": "1,576 J/kg",
+      "col": "#1f6f8b"
+     },
+     {
+      "label": "dew point 21 °C",
+      "value": 3115,
+      "txt": "3,115 J/kg",
+      "col": "#d9552c"
+     },
+     {
+      "label": "dew point 24 °C",
+      "value": 5022,
+      "txt": "5,022 J/kg",
+      "col": "#d9552c"
+     }
+    ],
+    "max": 5600,
+    "step": 0.12,
+    "foot": "ground temperature fixed at 31 °C; only the moisture changes"
+   },
+   "text": "Fuel depends enormously on moisture. Keep the ground at thirty one degrees and change only the dew point. At twelve degrees there is almost nothing: 7 joules per kilogram. At fifteen, 496. At eighteen, 1,576. At twenty one, 3,115. At twenty four, 5,022. Twelve degrees of dew point, seven hundred times the energy.",
+   "visual": "bars: CAPE by dew point"
+  },
+  {
+   "id": "b10",
+   "chapter": "2 · The fuel",
+   "scene": "equation",
+   "p": {
+    "label": "fuel into speed",
+    "eq": "w = √(2 × CAPE)",
+    "where": [
+     "all the fuel turned into upward motion",
+     "an upper limit: nothing slows the parcel down"
+    ],
+    "foot": "1,280 J/kg gives 51 m/s"
+   },
+   "text": "Fuel turns into speed. If every joule went into lifting the parcel, its top speed would be the square root of two times CAPE. For our thunderstorm that is 51 metres a second, about 182 kilometres an hour, straight up. My model reaches exactly that when nothing slows the parcel down, which is a good check that the bookkeeping is right.",
+   "visual": "equation card"
+  },
+  {
+   "id": "b11",
+   "chapter": "3 · Why real updrafts are slower",
+   "scene": "ec04_sounding",
+   "p": {
+    "k": 1,
+    "entrain": true
+   },
+   "text": "But real rising air is not sealed in a bag. It mixes with the drier air around it, and every bit of mixing steals warmth and moisture. Let the parcel swap ten percent of itself with its surroundings for every kilometre it climbs, and the top speed drops from 51 to 25 metres a second, and the cloud top from 13.3 to 10.5 kilometres.",
+   "visual": "sounding with entrainment"
+  },
+  {
+   "id": "b12",
+   "chapter": "3 · Why real updrafts are slower",
+   "scene": "quote",
+   "p": {
+    "lines": [
+     "Supercells are highly organized storms characterized by",
+     "updrafts that can attain speeds of over 100 mph (160 km/h)…"
+    ],
+    "hl": [
+     1
+    ],
+    "src": "NOAA JetStream, “Types of Thunderstorms”",
+    "src_short": "NOAA",
+    "foot": "the model's supercell: 33 m/s mixed, 69 m/s unmixed (119 to 249 km/h)"
+   },
+   "text": "How does that compare with real storms? NOAA says supercell updrafts can top a hundred miles an hour, a hundred and sixty kilometres an hour. My supercell sits on either side of that: 119 kilometres an hour with mixing, 249 without. Real updrafts live somewhere between the sealed bag and the leaky one. And remember the last episode: in my hail model, stones only grew past a baseball once the updraft reached about fifty metres a second. Of these four skies, only the supercell comes close.",
+   "visual": "NOAA quote"
+  },
+  {
+   "id": "b13a",
+   "chapter": "4 · The lid",
+   "scene": "quote",
+   "p": {
+    "lines": [
+     "…a layer of relatively warm air aloft, usually several",
+     "thousand feet above the ground, which suppresses",
+     "or delays the development of thunderstorms."
+    ],
+    "hl": [
+     1,
+     2
+    ],
+    "src": "US National Weather Service glossary, “Capping Inversion”",
+    "src_short": "NWS",
+    "foot": "the cap: warm air sitting on top of the cooler, humid air below"
+   },
+   "text": "Before the wind, there is one more thing a sky can do to a storm: put a lid on it. Forecasters call it the cap. The National Weather Service defines it as a layer of relatively warm air aloft, usually several thousand feet up, which suppresses or delays thunderstorms.",
+   "visual": "NWS quote"
+  },
+  {
+   "id": "b13b",
+   "chapter": "4 · The lid",
+   "scene": "ec04_sounding",
+   "p": {
+    "cap": 0,
+    "k": 3
+   },
+   "text": "Here is the supercell afternoon again, with one change: a layer two degrees warmer, sixteen hundred metres up. A thermal rising at two metres a second reaches the cloud base, then meets the warm layer and stops at 1.8 kilometres. Above the lid the fuel has not gone away: 976 joules per kilogram are still waiting, just out of reach.",
+   "visual": "sounding: capped, the thermal stalls"
+  },
+  {
+   "id": "b13c",
+   "chapter": "4 · The lid",
+   "scene": "ec04_sounding",
+   "p": {
+    "cap": 1,
+    "k": 3
+   },
+   "text": "To get through, the air has to be pushed through the cold gap below the lid, and that takes energy. Forecasters call it CIN, convective inhibition. Here it is 65 joules per kilogram, which means the air needs an upward speed of about 11 metres a second to coast through. Give it fifteen, and the storm explodes: free rising from 3.1 kilometres, top at 13.3.",
+   "visual": "sounding: pushed at 15 m/s, it breaks through"
+  },
+  {
+   "id": "b13d",
+   "chapter": "4 · The lid",
+   "scene": "table",
+   "p": {
+    "head": "the supercell afternoon with a warm layer at 1.6 km · from the model",
+    "hdr": [
+     "warm layer",
+     "fuel above",
+     "inhibition",
+     "push needed",
+     "10 m/s push",
+     "20 m/s push"
+    ],
+    "cols": [
+     0,
+     260,
+     520,
+     780,
+     1040,
+     1290
+    ],
+    "rows": [
+     [
+      "+0 °C",
+      "2,395 J/kg",
+      "0 J/kg",
+      "0 m/s",
+      "storm",
+      "storm"
+     ],
+     [
+      "+1 °C",
+      "1,300 J/kg",
+      "24 J/kg",
+      "7 m/s",
+      "storm",
+      "storm"
+     ],
+     [
+      "+2 °C",
+      "976 J/kg",
+      "65 J/kg",
+      "11 m/s",
+      "nothing",
+      "storm"
+     ],
+     [
+      "+3 °C",
+      "680 J/kg",
+      "125 J/kg",
+      "16 m/s",
+      "nothing",
+      "storm"
+     ],
+     [
+      "+4 °C",
+      "424 J/kg",
+      "206 J/kg",
+      "20 m/s",
+      "nothing",
+      "nothing"
+     ],
+     [
+      "+5 °C",
+      "215 J/kg",
+      "311 J/kg",
+      "25 m/s",
+      "nothing",
+      "nothing"
+     ]
+    ],
+    "x0": 200,
+    "lh": 74,
+    "foot": "push needed = √(2 × inhibition); the last two columns are separate runs of the model"
+   },
+   "text": "Make the lid stronger, one degree at a time. With no lid, a gentle thermal is enough. One degree: a push of 7 metres a second. Two degrees: 11. Three: 16. Four: 20, and even a twenty metre a second push fails. The last two columns are separate model runs with a real push, and they agree with the formula every time: the square root of twice the inhibition.",
+   "visual": "table: cap strength, fuel, inhibition, push needed, outcomes"
+  },
+  {
+   "id": "b13e",
+   "chapter": "4 · The lid",
+   "scene": "quote",
+   "p": {
+    "lines": [
+     "Three basic ingredients are required for a thunderstorm to form:",
+     "moisture, rising unstable air…, and a lifting mechanism",
+     "to provide the “nudge.”"
+    ],
+    "hl": [
+     1,
+     2
+    ],
+    "src": "NOAA National Severe Storms Laboratory, “Thunderstorm Basics”",
+    "src_short": "NSSL",
+    "foot": "lift: hills and mountains, or where warm and cold, or wet and dry, air bump together"
+   },
+   "text": "That is why NSSL lists three ingredients for a thunderstorm: moisture, unstable air, and a lifting mechanism to provide the nudge. The nudge comes from hills and mountains, or from places where warm and cold air, or wet and dry air, bump together. And the lid does something sinister while it holds. The weather service notes that air below the cap can keep warming and moistening. So a capped afternoon can keep building fuel, and then release it all at once wherever something finally lifts it.",
+   "visual": "NSSL quote"
+  },
+  {
+   "id": "b13",
+   "chapter": "5 · The second question: wind",
+   "scene": "ec04_clouds",
+   "p": {
+    "ks": [
+     1,
+     2,
+     3
+    ],
+    "tilt": true
+   },
+   "text": "Fuel decides how strong a storm can be. The wind decides what kind of storm it becomes. To see how, I let the rising air drift with the wind at every height as it climbs, using the slower, mixed updraft. Here are three storms with the same fuel or more. The first has almost no change of wind with height: its rising air drifts only 1.9 kilometres sideways on the way up. The second has a wind that strengthens to 11 metres a second at six kilometres: 5.2 kilometres of drift. The third, 28 metres a second: the updraft leans 11.6 kilometres downwind.",
+   "visual": "three tilted clouds with drift labels"
+  },
+  {
+   "id": "b14",
+   "chapter": "5 · The second question: wind",
+   "scene": "quote",
+   "p": {
+    "lines": [
+     "With rain falling back into the updraft,",
+     "the supply of rising moist air is cut-off,",
+     "and the life of the single cell thunderstorm is short."
+    ],
+    "hl": [
+     0,
+     2
+    ],
+    "src": "NOAA JetStream, “Types of Thunderstorms”",
+    "src_short": "NOAA"
+   },
+   "text": "That lean matters because of rain. In an upright storm, rain falls straight back down through the updraft. As NOAA puts it, with rain falling back into the updraft, the supply of rising moist air is cut off, and the life of the storm is short. That is the ordinary, popcorn thunderstorm: up and gone within an hour or so.",
+   "visual": "NOAA quote"
+  },
+  {
+   "id": "b15",
+   "chapter": "5 · The second question: wind",
+   "scene": "quote",
+   "p": {
+    "lines": [
+     "A supercell is a long-lived (greater than 1 hour)",
+     "and highly organized storm feeding off an updraft…",
+     "that is tilted and rotating."
+    ],
+    "hl": [
+     2
+    ],
+    "src": "NOAA National Severe Storms Laboratory, “Thunderstorm Types”",
+    "src_short": "NSSL",
+    "foot": "multicell: new updrafts form along the edge of the rain-cooled air"
+   },
+   "text": "Tilt the updraft and the rain falls beside it instead of into it, so the storm can keep feeding. With some tilt you get a multicell: old cells rain out while new ones grow along the edge of their cold outflow. With a lot, you get a supercell, which NSSL describes as long lived, highly organised, and feeding off an updraft that is tilted and rotating.",
+   "visual": "NSSL quote"
+  },
+  {
+   "id": "b16",
+   "chapter": "6 · The map of storms",
+   "scene": "ec04_regime",
+   "p": {},
+   "text": "Put the two questions on one chart: fuel up the side, wind change along the bottom. Forecasters combine them into one ratio, the bulk Richardson number, fuel divided by wind change squared. Studies of simulated storms found supercells most likely when it is between fifteen and forty five, and multicells above that. My multicell lands at 125. My supercell at 36. My ordinary storm lands in the multicell zone too, at 947: this ratio cannot tell a storm with almost no wind change from a multicell. That difference is the tilt we just saw. And the National Weather Service's rule of thumb, more than forty knots of wind change in the lowest six kilometres, sits right where the supercells begin.",
+   "visual": "regime chart with BRN lines and the cases"
+  },
+  {
+   "id": "b17",
+   "chapter": "6 · The map of storms",
+   "scene": "statement",
+   "p": {
+    "lines": [
+     "Fuel sets how strong.",
+     "Wind sets what kind."
+    ],
+    "accent": [
+     1
+    ],
+    "sub": "the same parcel, four different skies"
+   },
+   "text": "So that is the whole family. Fuel sets how strong a storm can be. Wind sets what kind of storm it becomes. A cumulus, a popcorn storm, a multicell line and a supercell are the same parcel of air, in four different skies.",
+   "visual": "statement"
+  },
+  {
+   "id": "b18",
+   "chapter": "Limits",
+   "scene": "bullets",
+   "p": {
+    "head": "Limits",
+    "numbered": true,
+    "items": [
+     "One parcel, not a whole storm",
+     "Mixing is one fixed number, ten percent per km",
+     "Wind changes in speed only, not direction",
+     "Cloud tops are where the rising air stops"
+    ]
+   },
+   "text": "The limits. This is one parcel of air, not a simulated storm, so it cannot make rain, outflow or rotation. The cloud tops are simply where my rising parcel stops; real anvils spread out and overshoot. Mixing is one fixed number, which real storms do not obey. And my wind only changes speed with height. NOAA says supercells do best when the wind also turns with height, which helps the whole cloud rotate, and my model has no rotation at all.",
+   "visual": "numbered limits"
+  },
+  {
+   "id": "b19",
+   "chapter": "Three things",
+   "scene": "bullets",
+   "p": {
+    "head": "Three things",
+    "numbered": true,
+    "items": [
+     "Humid air rises because condensing water heats it",
+     "Fuel (CAPE) sets how strong a storm can be",
+     "Wind change with height sets what kind it becomes"
+    ]
+   },
+   "text": "Three things. Humid air keeps rising because condensing water heats it. The fuel, CAPE, sets how strong a storm can be. And the change of wind with height sets what kind of storm it becomes.",
+   "visual": "numbered summary"
+  },
+  {
+   "id": "b20",
+   "chapter": "",
+   "scene": "endcard",
+   "p": {
+    "next_label": "Next on Earth Worked Out",
+    "next": [
+     "Why Tornado Alley",
+     "is where it is"
+    ]
+   },
+   "text": "This is Earth Worked Out: real physics, run on screen. The model's code is linked below. Next time: why Tornado Alley is where it is.",
+   "visual": "end card with space for YouTube end-screen elements"
+  }
+ ]
+}
