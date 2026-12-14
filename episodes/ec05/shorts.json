@@ -1,0 +1,12 @@
+[
+ {"id": "short1_map", "title": "I drew Tornado Alley without using a single tornado record",
+  "head": ["No tornado data.", "Just three rules about air."], "beats": ["b01", "b13"], "sx": 20, "sw": 1880,
+  "tag": "Full video: why Tornado Alley is where it is",
+  "thumb": {"big": ["NO TORNADO", "DATA USED"], "small": "three rules about air", "beat": "b13", "at": 0.9},
+  "description": "A map built from three rules (moist air from the Gulf, dry air off the Rockies, the jet stream) and the shape of North America, with no tornado records: it peaks over the southern Plains. A model with stated limits. From the full video on Earth Worked Out. #tornado #weather #science\n\nSubscribe: https://www.youtube.com/@EarthWorkedOut?sub_confirmation=1"},
+ {"id": "short2_wall", "title": "Build a wall along the Gulf coast and Tornado Alley shrinks by 84%",
+  "head": ["A wall along the Gulf coast.", "Tornado Alley shrinks."], "beats": ["b16", "b18"], "sx": 20, "sw": 1880,
+  "tag": "Full video: why Tornado Alley is where it is",
+  "thumb": {"big": ["WALL THE", "GULF COAST"], "small": "what happens to Tornado Alley", "beat": "b18", "at": 0.9},
+  "description": "Same three-ingredient model, but with an imaginary east-west mountain wall along the Gulf coast: the area of strong overlap shrinks from about 1.36 to 0.21 million km2. North America's mountains run north to south, so the Gulf's moist air has an open road north. From the full video on Earth Worked Out. #tornado #weather #science\n\nSubscribe: https://www.youtube.com/@EarthWorkedOut?sub_confirmation=1"}
+]
